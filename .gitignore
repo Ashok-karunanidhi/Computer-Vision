@@ -1,0 +1,8 @@
+Covid X-rays/.gradio/certificate.pem
+Covid X-rays/Data
+Covid X-rays/Models
+Covid X-rays/__pycache__
+Covid X-rays/X-ray+Data.zip
+Covid X-rays/model/ai_model_best.model.keras
+Covid X-rays/vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5
+Covid X-rays/model/tuned_ai_model_best.model.keras
